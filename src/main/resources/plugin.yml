@@ -1,0 +1,15 @@
+name: WardenCrusher
+version: ${version}
+main: com.modforge.wardencrusher.WardenCrusherPlugin
+api-version: "1.21"
+author: ModForge
+description: Craftable OP mace with sonic leap impact, sculk shockwaves, and crushing knockback.
+commands:
+  wardencrusher:
+    description: Gives the player a Warden Crusher.
+    usage: /wardencrusher
+    permission: wardencrusher.give
+permissions:
+  wardencrusher.give:
+    description: Allows giving Warden Crushers.
+    default: op
