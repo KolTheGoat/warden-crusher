@@ -12,8 +12,8 @@ import org.bukkit.NamespacedKey;
 import org.bukkit.Particle;
 import org.bukkit.Sound;
 import org.bukkit.command.Command;
+import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;
-import org.bukkit.command.TabExecutor;
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.LivingEntity;
 import org.bukkit.entity.Player;
@@ -31,7 +31,7 @@ import org.bukkit.persistence.PersistentDataType;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.bukkit.util.Vector;
 
-public final class WardenCrusherPlugin extends JavaPlugin implements Listener, TabExecutor {
+public final class WardenCrusherPlugin extends JavaPlugin implements Listener, CommandExecutor {
     private static final long CRUSH_COOLDOWN_MS = 8_000;
     private static final long IMPACT_WINDOW_MS = 3_500;
     private static final double CRUSH_RADIUS = 6.0;
